@@ -235,8 +235,7 @@ function Hero() {
           transition={{ duration: 0.7, delay: 0.5 }}
           className="text-white/75 text-lg md:text-xl max-w-xl leading-relaxed mb-10"
         >
-          Levamos saúde com precisão, segurança e velocidade a cada ponto de venda.
-          Sua farmácia nunca para.
+          Conectamos fabricantes e clientes com precisão, agilidade e total conformidade sanitária. O estoque certo, no lugar certo, na hora certa.
         </motion.p>
 
         <motion.div
@@ -628,9 +627,9 @@ function Contato() {
 
             <address className="not-italic space-y-5">
               {[
-                { icon: Phone, label: 'Telefone', value: '(11) 4000-0000', href: 'tel:+551140000000' },
+                { icon: Phone, label: 'Telefone', value: '(21) 97039-2921', href: 'tel:+5521970392921' },
                 { icon: Mail, label: 'E-mail', value: 'contato@efraimpharma.com.br', href: 'mailto:contato@efraimpharma.com.br' },
-                { icon: MapPin, label: 'Endereço', value: 'Av. Farmacêutica, 1200 — São Paulo, SP', href: undefined },
+                { icon: MapPin, label: 'Endereço', value: 'Estrada Caxambu — Duque de Caxias, RJ', href: undefined },
               ].map(c => (
                 <div key={c.label} className="flex items-center gap-4">
                   <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style={{ background: 'linear-gradient(135deg, #1B3A6B15, #16A34A15)' }} aria-hidden="true">
@@ -742,10 +741,10 @@ function Contato() {
                     </div>
                     <button
                       type="submit"
-                      className="w-full py-4 rounded-xl text-white font-bold text-sm transition-all duration-200 hover:scale-[1.02] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-500"
-                      style={{ background: 'linear-gradient(135deg, #1B3A6B, #16A34A)' }}
+                      className="inline-flex items-center justify-center gap-2 w-full py-4 rounded-full text-white font-semibold text-base cursor-pointer transition-all duration-200 hover:scale-105 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-500"
+                      style={{ background: 'linear-gradient(135deg, #16A34A, #15803d)' }}
                     >
-                      Enviar mensagem
+                      Enviar mensagem <ChevronRight size={18} aria-hidden="true" />
                     </button>
                   </motion.form>
                 )}
